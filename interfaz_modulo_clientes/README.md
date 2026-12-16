@@ -1,16 +1,28 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Colitas Conectadas — Módulo Front-end de Registro de Clientes
 
-Currently, two official plugins are available:
+**Evidencia:** GA7-220501096-AA4-EV03 — Componente front-end del proyecto formativo y proyectos de clase  
+**Aprendiz:** Luis Ricardo Estrada Restrepo  
+**Programa:** Tecnólogo en Análisis y Desarrollo de Software (ADSO) — Ficha 3336047  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Descripción del Módulo
+Interfaz gráfica web desarrollada en **React** para el registro y validación de clientes de la clínica veterinaria **Colitas Conectadas**. El componente valida los datos en tiempo real y los envía mediante peticiones HTTP `POST` en formato JSON hacia una API REST desarrollada en Java, almacenando la información en **MySQL**.
 
-## React Compiler
+## Tecnologías Utilizadas
+* **Front-end:** React 18, Vite, Tailwind CSS, Lucide React
+* **Back-end:** Java (API REST en `http://localhost:8080/api/clientes/registrar`)
+* **Base de Datos:** MySQL (gestionada mediante XAMPP / phpMyAdmin)
+* **Control de Versiones:** Git y GitHub
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Estándares de Codificación Aplicados
+* **Documentación:** Bloques JSDoc (`@fileoverview`, `@component`, `@param`, `@returns`) y comentarios descriptivos por sección.
+* **Convenciones de nombres:** `PascalCase` para componentes (`App`), `camelCase` para estados y funciones (`formData`, `validateForm`, `handleSubmit`), `UPPER_SNAKE_CASE` para constantes (`API_CLIENTES_URL`, `FORM_FIELDS`) y minúsculas para directorios (`src`).
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Ejecución Local
+1. Iniciar **Apache** y **MySQL** en el panel de control de **XAMPP**.
+2. Ejecutar el servidor **Back-end** en el puerto `8080`.
+3. Abrir una terminal en `interfaz_modulo_clientes` y ejecutar:
+   ```bash
+   npm install
+   npm run dev
